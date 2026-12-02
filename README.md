@@ -8,6 +8,35 @@ Built with React, Node.js/Express, MongoDB and Socket.IO.
 
 > Payments are simulated. There is no payment gateway, no card details are requested and no money moves.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/catalogue.jpg" alt="The movie catalogue with search, genre, language and sort filters"></td>
+    <td width="50%"><img src="docs/screenshots/seat-map.jpg" alt="The seat map with two Prime seats selected and the price total at the bottom"></td>
+  </tr>
+  <tr>
+    <td><sub>Browse and filter the catalogue.</sub></td>
+    <td><sub>Pick exact seats on the screen's own layout.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/review-and-pay.jpg" alt="Review and pay page with a ten-minute countdown, a declined demo payment and a retry"></td>
+    <td width="50%"><img src="docs/screenshots/booking-confirmed.jpg" alt="Booking confirmed page with the booking reference, seats, payment and cancellation terms"></td>
+  </tr>
+  <tr>
+    <td><sub>Seats are held for ten minutes. A declined demo payment can be retried.</sub></td>
+    <td><sub>Confirmation with a booking reference and the refund terms.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/seats-taken-live.jpg" alt="A customer's seat map after another customer held the same seats, with a notice that they were taken"></td>
+    <td width="50%"><img src="docs/screenshots/admin-dashboard.jpg" alt="Admin dashboard with revenue, tickets sold, occupancy, top movies and recent bookings"></td>
+  </tr>
+  <tr>
+    <td><sub>Two customers, same seats: the second browser updates live and says the seats were taken.</sub></td>
+    <td><sub>Admin dashboard, computed from booking data.</sub></td>
+  </tr>
+</table>
+
 ## Why
 
 Seat booking is a small domain with real consistency problems: two people clicking the same seat,
